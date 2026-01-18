@@ -1,0 +1,9 @@
+streamlit
+pydantic
+ortools
+unsloth
+transformers
+accelerate
+bitsandbytes
+torch
+matplotlib
